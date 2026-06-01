@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAMEFORGE | Проверка совместимости ПК</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="logo">GAME<span class="accent">FORGE</span></div>
+            <div class="top-center">КОНФИГУРАТОР СБОРКИ</div>
+        </div>
+    </header>
+
+    <div class="configurator-layout">
+        
+        <!-- ЛЕВОЕ МЕНЮ -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">КАТЕГОРИИ</h3>
+                <nav class="category-list">
+                    <button class="cat-btn active" data-cat="cpu">Процессор</button>
+                    <button class="cat-btn" data-cat="mb">Материнская плата</button>
+                    <button class="cat-btn" data-cat="ram">Оперативная память</button>
+                    <button class="cat-btn" data-cat="gpu">Видеокарта</button>
+                    <button class="cat-btn" data-cat="psu">Блок питания</button>
+                    <button class="cat-btn" data-cat="case">Корпус</button>
+                </nav>
+            </div>
+            <div class="sidebar-footer">
+                <button class="reset-btn" id="reset-btn">СБРОСИТЬ СБОРКУ</button>
+            </div>
+        </aside>
+
+        <!--Список товаров-->
+        <main class="products-area">
+            <div class="products-header">
+                <h2 class="current-category-title" id="category-title">Процессор</h2>
+                <span class="help-text">Выберите компонент для добавления в сборку</span>
+            </div>
+
+            <div class="products-list" id="products-list">
+                <!-- Процессоры -->
+                <div class="product-item" data-cat="cpu" data-id="cpu1" data-socket="LGA1700" data-tdp="65">
+                    <div class="product-main">
+                        <input type="radio" name="cpu" class="custom-radio" value="cpu1">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/INTEL I5 12400F.webp" alt="i5-13400F" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Intel Core i5-13400F</h3>
+                            <div class="specs">10 ядер • LGA1700 • 65W</div>
+                        </div>
+                    </div>
+                    <div class="price">25 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="cpu" data-id="cpu2" data-socket="LGA1700" data-tdp="125">
+                    <div class="product-main">
+                        <input type="radio" name="cpu" class="custom-radio" value="cpu2">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/Intel Core i7-13700K.webp" alt="i7-13700K" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Intel Core i7-13700K</h3>
+                            <div class="specs">16 ядер • LGA1700 • 125W</div>
+                        </div>
+                    </div>
+                    <div class="price">55 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="cpu" data-id="cpu3" data-socket="AM5" data-tdp="105">
+                    <div class="product-main">
+                        <input type="radio" name="cpu" class="custom-radio" value="cpu3">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/AMD Ryzen 5 7600X.webp" alt="Ryzen 5" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>AMD Ryzen 5 7600X</h3>
+                            <div class="specs">6 ядер • AM5 • 105W</div>
+                        </div>
+                    </div>
+                    <div class="price">35 000 ₽</div>
+                </div>
+                
+                <div class="product-item" data-cat="cpu" data-id="cpu4" data-socket="AM5" data-tdp="105">
+                    <div class="product-main">
+                        <input type="radio" name="cpu" class="custom-radio" value="cpu4">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/AMD Ryzen 7 7700X.webp" alt="Ryzen 7" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>AMD Ryzen 7 7700X</h3>
+                            <div class="specs">8 ядер • AM5 • 105W</div>
+                        </div>
+                    </div>
+                    <div class="price">45 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="cpu" data-id="cpu5" data-socket="AM5" data-tdp="170">
+                    <div class="product-main">
+                        <input type="radio" name="cpu" class="custom-radio" value="cpu5">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/AMD Ryzen 9 7950X.webp" alt="Ryzen 9" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>AMD Ryzen 9 7950X</h3>
+                            <div class="specs">16 ядер • AM5 • 170W</div>
+                        </div>
+                    </div>
+                    <div class="price">75 000 ₽</div>
+                </div>
+
+                <!-- Материнские платы -->
+                <div class="product-item" data-cat="mb" data-id="mb1" data-socket="LGA1700" data-ram="DDR4" data-form="mATX">
+                    <div class="product-main">
+                        <input type="radio" name="mb" class="custom-radio" value="mb1">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/MSI PRO B760M-A WiFi.webp" alt="MSI PRO" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>MSI PRO B760M-A WiFi</h3>
+                            <div class="specs">LGA1700 • DDR4 • mATX</div>
+                        </div>
+                    </div>
+                    <div class="price">18 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="mb" data-id="mb2" data-socket="LGA1700" data-ram="DDR5" data-form="ATX">
+                    <div class="product-main">
+                        <input type="radio" name="mb" class="custom-radio" value="mb2">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/ASUS TUF Z790-PLUS WiFi.webp" alt="ASUS TUF" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>ASUS TUF Z790-PLUS WiFi</h3>
+                            <div class="specs">LGA1700 • DDR5 • ATX</div>
+                        </div>
+                    </div>
+                    <div class="price">28 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="mb" data-id="mb3" data-socket="AM5" data-ram="DDR5" data-form="mATX">
+                    <div class="product-main">
+                        <input type="radio" name="mb" class="custom-radio" value="mb3">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/MSI MAG B650M TOMAHAWK.webp" alt="MSI TOMAHAWK" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>MSI MAG B650M TOMAHAWK</h3>
+                            <div class="specs">AM5 • DDR5 • mATX</div>
+                        </div>
+                    </div>
+                    <div class="price">25 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="mb" data-id="mb4" data-socket="AM5" data-ram="DDR5" data-form="ATX">
+                    <div class="product-main">
+                        <input type="radio" name="mb" class="custom-radio" value="mb4">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/ASUS ROG STRIX X670E-E.webp" alt="ASUS ROG" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>ASUS ROG STRIX X670E-E</h3>
+                            <div class="specs">AM5 • DDR5 • ATX</div>
+                        </div>
+                    </div>
+                    <div class="price">42 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="mb" data-id="mb5" data-socket="LGA1700" data-ram="DDR5" data-form="ATX">
+                    <div class="product-main">
+                        <input type="radio" name="mb" class="custom-radio" value="mb5">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/Gigabyte Z790 AORUS ELITE.webp" alt="Gigabyte AORUS" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Gigabyte Z790 AORUS ELITE</h3>
+                            <div class="specs">LGA1700 • DDR5 • ATX</div>
+                        </div>
+                    </div>
+                    <div class="price">32 000 ₽</div>
+                </div>
+
+                <!-- ОЗУ -->
+                <div class="product-item" data-cat="ram" data-id="ram1" data-type="DDR4">
+                    <div class="product-main">
+                        <input type="radio" name="ram" class="custom-radio" value="ram1">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/Kingston Fury Beast 16GB.webp" alt="Kingston" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Kingston Fury Beast 16GB</h3>
+                            <div class="specs">DDR4 • 3200MHz</div>
+                        </div>
+                    </div>
+                    <div class="price">8 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="ram" data-id="ram2" data-type="DDR4">
+                    <div class="product-main">
+                        <input type="radio" name="ram" class="custom-radio" value="ram2">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/Corsair Vengeance 32GB.webp" alt="Corsair" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Corsair Vengeance 32GB</h3>
+                            <div class="specs">DDR4 • 3600MHz</div>
+                        </div>
+                    </div>
+                    <div class="price">12 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="ram" data-id="ram3" data-type="DDR5">
+                    <div class="product-main">
+                        <input type="radio" name="ram" class="custom-radio" value="ram3">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/G.Skill Trident Z5 32GB.webp" alt="G.Skill" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>G.Skill Trident Z5 32GB</h3>
+                            <div class="specs">DDR5 • 5600MHz</div>
+                        </div>
+                    </div>
+                    <div class="price">16 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="ram" data-id="ram4" data-type="DDR5">
+                    <div class="product-main">
+                        <input type="radio" name="ram" class="custom-radio" value="ram4">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/Kingston Fury Renegade 32GB.webp" alt="Kingston Renegade" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Kingston Fury Renegade 32GB</h3>
+                            <div class="specs">DDR5 • 6000MHz</div>
+                        </div>
+                    </div>
+                    <div class="price">19 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="ram" data-id="ram5" data-type="DDR5">
+                    <div class="product-main">
+                        <input type="radio" name="ram" class="custom-radio" value="ram5">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/Corsair Dominator 64GB.webp" alt="Dominator" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Corsair Dominator 64GB</h3>
+                            <div class="specs">DDR5 • 6400MHz</div>
+                        </div>
+                    </div>
+                    <div class="price">35 000 ₽</div>
+                </div>
+
+                <!-- Видеокарты -->
+                <div class="product-item" data-cat="gpu" data-id="gpu1" data-tdp="115" data-len="245">
+                    <div class="product-main">
+                        <input type="radio" name="gpu" class="custom-radio" value="gpu1">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/Palit RTX 4060 Dual.webp" alt="RTX 4060" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Palit RTX 4060 Dual</h3>
+                            <div class="specs">8GB • 115W • 245мм</div>
+                        </div>
+                    </div>
+                    <div class="price">35 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="gpu" data-id="gpu2" data-tdp="200" data-len="260">
+                    <div class="product-main">
+                        <input type="radio" name="gpu" class="custom-radio" value="gpu2">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/MSI RTX 4070 VENTUS 2X.webp" alt="RTX 4070" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>MSI RTX 4070 VENTUS 2X</h3>
+                            <div class="specs">12GB • 200W • 260мм</div>
+                        </div>
+                    </div>
+                    <div class="price">55 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="gpu" data-id="gpu3" data-tdp="285" data-len="310">
+                    <div class="product-main">
+                        <input type="radio" name="gpu" class="custom-radio" value="gpu3">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/ASUS RTX 4070 Ti ROG STRIX.webp" alt="RTX 4070 Ti" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>ASUS RTX 4070 Ti ROG STRIX</h3>
+                            <div class="specs">12GB • 285W • 310мм</div>
+                        </div>
+                    </div>
+                    <div class="price">85 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="gpu" data-id="gpu4" data-tdp="320" data-len="335">
+                    <div class="product-main">
+                        <input type="radio" name="gpu" class="custom-radio" value="gpu4">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/Gigabyte RTX 4080 GAMING OC.webp" alt="RTX 4080" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Gigabyte RTX 4080 GAMING OC</h3>
+                            <div class="specs">16GB • 320W • 335мм</div>
+                        </div>
+                    </div>
+                    <div class="price">115 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="gpu" data-id="gpu5" data-tdp="450" data-len="340">
+                    <div class="product-main">
+                        <input type="radio" name="gpu" class="custom-radio" value="gpu5">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/MSI RTX 4090 SUPRIM X.webp" alt="RTX 4090" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>MSI RTX 4090 SUPRIM X</h3>
+                            <div class="specs">24GB • 450W • 340мм</div>
+                        </div>
+                    </div>
+                    <div class="price">190 000 ₽</div>
+                </div>
+
+                <!-- Блоки питания -->
+                <div class="product-item" data-cat="psu" data-id="psu1" data-watt="550">
+                    <div class="product-main">
+                        <input type="radio" name="psu" class="custom-radio" value="psu1">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/DeepCool PK550D.webp" alt="DeepCool" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>DeepCool PK550D</h3>
+                            <div class="specs">80+ Bronze • 550W</div>
+                        </div>
+                    </div>
+                    <div class="price">6 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="psu" data-id="psu2" data-watt="650">
+                    <div class="product-main">
+                        <input type="radio" name="psu" class="custom-radio" value="psu2">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/be quiet! Pure Power 12.webp" alt="be quiet" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>be quiet! Pure Power 12</h3>
+                            <div class="specs">80+ Gold • 650W</div>
+                        </div>
+                    </div>
+                    <div class="price">9 500 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="psu" data-id="psu3" data-watt="750">
+                    <div class="product-main">
+                        <input type="radio" name="psu" class="custom-radio" value="psu3">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/Corsair RM750e.webp" alt="Corsair" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Corsair RM750e</h3>
+                            <div class="specs">80+ Gold • 750W</div>
+                        </div>
+                    </div>
+                    <div class="price">12 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="psu" data-id="psu4" data-watt="850">
+                    <div class="product-main">
+                        <input type="radio" name="psu" class="custom-radio" value="psu4">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/Seasonic Focus GX-850.webp" alt="Seasonic" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Seasonic Focus GX-850</h3>
+                            <div class="specs">80+ Gold • 850W</div>
+                        </div>
+                    </div>
+                    <div class="price">14 500 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="psu" data-id="psu5" data-watt="1000">
+                    <div class="product-main">
+                        <input type="radio" name="psu" class="custom-radio" value="psu5">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/ASUS ROG Thor 1000W.webp" alt="ASUS ROG" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>ASUS ROG Thor 1000W</h3>
+                            <div class="specs">80+ Platinum • 1000W</div>
+                        </div>
+                    </div>
+                    <div class="price">22 000 ₽</div>
+                </div>
+
+                <!-- Корпуса -->
+                <div class="product-item" data-cat="case" data-id="case1" data-maxLen="280" data-form="mATX">
+                    <div class="product-main">
+                        <input type="radio" name="case" class="custom-radio" value="case1">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/DeepCool MATREXX 55.webp" alt="DeepCool" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>DeepCool MATREXX 55</h3>
+                            <div class="specs">mATX • До 280мм GPU</div>
+                        </div>
+                    </div>
+                    <div class="price">8 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="case" data-id="case2" data-maxLen="330" data-form="ATX">
+                    <div class="product-main">
+                        <input type="radio" name="case" class="custom-radio" value="case2">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/NZXT H5 Flow.webp" alt="NZXT H5" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>NZXT H5 Flow</h3>
+                            <div class="specs">ATX • До 330мм GPU</div>
+                        </div>
+                    </div>
+                    <div class="price">15 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="case" data-id="case3" data-maxLen="360" data-form="ATX">
+                    <div class="product-main">
+                        <input type="radio" name="case" class="custom-radio" value="case3">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/LIAND LI O11.webp" alt="Lian Li" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Lian Li O11 Dynamic</h3>
+                            <div class="specs">ATX • До 360мм GPU</div>
+                        </div>
+                    </div>
+                    <div class="price">25 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="case" data-id="case4" data-maxLen="200" data-form="ITX">
+                    <div class="product-main">
+                        <input type="radio" name="case" class="custom-radio" value="case4">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/NZXT H1 V2.webp" alt="NZXT H1" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>NZXT H1 V2</h3>
+                            <div class="specs">ITX • До 200мм GPU</div>
+                        </div>
+                    </div>
+                    <div class="price">35 000 ₽</div>
+                </div>
+
+                <div class="product-item" data-cat="case" data-id="case5" data-maxLen="400" data-form="ATX">
+                    <div class="product-main">
+                        <input type="radio" name="case" class="custom-radio" value="case5">
+                        <span class="selection-dot"></span>
+                        <div class="product-img-wrap">
+                            <img src="images/Fractal Torrent.webp" alt="Fractal" class="component-img">
+                        </div>
+                        <div class="product-info">
+                            <h3>Fractal Torrent</h3>
+                            <div class="specs">ATX • До 400мм GPU</div>
+                        </div>
+                    </div>
+                    <div class="price">28 000 ₽</div>
+                </div>
+            </div>
+        </main>
+
+        <!-- ПРАВАЯ ПАНЕЛЬ -->
+        <aside class="summary-panel">
+            <div class="summary-content">
+                <h3>РЕЗУЛЬТАТ СБОРКИ</h3>
+                
+                <div class="total-price-block">
+                    <span class="price-label">Ориентировочная цена:</span>
+                    <span class="price-value" id="total-price">0 ₽</span>
+                </div>
+
+                <div class="compatibility-report" id="compat-report">
+                    <h4 class="report-header">Статус совместимости</h4>
+                    <div class="status-badge" id="status-badge">ОЖИДАНИЕ</div>
+                    
+                    <div class="details-accordion" id="details-accordion">
+                        <button class="accordion-trigger">Показать детали проверки ▼</button>
+                        <div class="accordion-content" id="accordion-content">
+                            <ul id="issues-list">
+                                <!-- Сюда JS пишет ошибки -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="current-config-list">
+                    <h4>ВЫБРАННЫЕ КОМПОНЕНТЫ:</h4>
+                    <ul id="config-list">
+                        <li class="empty-msg">Список пуст</li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!--FAQ -->
+    <section id="faq" class="section-faq">
+        <div class="container">
+            <h2>Частые вопросы</h2>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-btn">Как проверить совместимость? <span class="arrow">▼</span></button>
+                    <div class="faq-content"><p>Выберите по одному компоненту из каждой категории. Система автоматически проверит сокеты, типы памяти, габариты и мощность.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">Можно ли сохранить сборку? <span class="arrow">▼</span></button>
+                    <div class="faq-content"><p>Конфигурация хранится в памяти браузера до перезагрузки страницы.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Форма обратной связи -->
+    <section id="contact" class="section-contact">
+        <div class="container">
+            <h2>Остались вопросы?</h2>
+            <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="c-name">Ваше имя</label>
+                    <input type="text" id="c-name" placeholder="Иван" required>
+                    <span class="error-msg">Минимум 2 символа</span>
+                </div>
+                <div class="form-group">
+                    <label for="c-email">Email</label>
+                    <input type="email" id="c-email" placeholder="mail@example.com" required>
+                    <span class="error-msg">Некорректный email</span>
+                </div>
+                <div class="form-group">
+                    <label for="c-message">Сообщение</label>
+                    <textarea id="c-message" rows="3" placeholder="Вопрос по сборке..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Отправить вопрос</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>GAMEFORGE</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
